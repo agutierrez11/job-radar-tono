@@ -1,19 +1,43 @@
 [
     {
-        "empresa": "Binance",
-        "puesto": "VIP & Institutional Sales Manager",
-        "ubicacion": "Brazil,  Mexico,  UK",
-        "url": "https://jobicy.com/jobs/161217-vip-institutional-sales-manager",
-        "match_score": 1.0,
-        "justificacion": "Sector: Coincide con tu experiencia en CRYPTO, BLOCKCHAIN. Rol: Posición comercial de Sales, manager. Ubicación ideal: Brazil,  Mexico,  UK."
+        "empresa": "Canonical",
+        "puesto": "Channel Partner Sales Executive",
+        "ubicacion": "EMEA,  LATAM,  Canada,  USA",
+        "url": "https://jobicy.com/jobs/161648-channel-partner-sales-executive",
+        "match_score": 0.8,
+        "justificacion": "Rol: Posición comercial de Sales, partner. Ubicación ideal: EMEA,  LATAM,  Canada,  USA."
     },
     {
-        "empresa": "Palmstreet",
-        "puesto": "Business Development Manager – U.S. Market (Remote, Mexico)",
-        "ubicacion": "Mexico",
-        "url": "https://jobicy.com/jobs/168539-business-development-manager-u-s-market-remote-mexico",
-        "match_score": 0.8,
-        "justificacion": "Rol: Posición comercial de Business development, manager. Ubicación ideal: Mexico."
+        "empresa": "Canonical",
+        "puesto": "Regional BDR Team Manager",
+        "ubicacion": "Anywhere",
+        "url": "https://jobicy.com/jobs/161694-regional-bdr-team-manager",
+        "match_score": 0.55,
+        "justificacion": "Rol: Posición comercial de Bd, bdr. Modalidad: Remoto Global compatible."
+    },
+    {
+        "empresa": "Canonical",
+        "puesto": "Partner Sales Manager - IHV Alliances",
+        "ubicacion": "Anywhere",
+        "url": "https://jobicy.com/jobs/161692-partner-sales-manager-ihv-alliances",
+        "match_score": 0.55,
+        "justificacion": "Rol: Posición comercial de Sales, partner. Modalidad: Remoto Global compatible."
+    },
+    {
+        "empresa": "Canonical",
+        "puesto": "Partner Sales Director - IHV Alliances",
+        "ubicacion": "Anywhere",
+        "url": "https://jobicy.com/jobs/161689-partner-sales-director-ihv-alliances",
+        "match_score": 0.55,
+        "justificacion": "Rol: Posición comercial de Sales, partner. Modalidad: Remoto Global compatible."
+    },
+    {
+        "empresa": "Canonical",
+        "puesto": "Manager of Enterprise Open Source Sales Team",
+        "ubicacion": "Anywhere",
+        "url": "https://jobicy.com/jobs/161685-manager-of-enterprise-open-source-sales-team",
+        "match_score": 0.55,
+        "justificacion": "Rol: Posición comercial de Sales, manager. Modalidad: Remoto Global compatible."
     },
     {
         "empresa": "Credit Wellness, LLC",
